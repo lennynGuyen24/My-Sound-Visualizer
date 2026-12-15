@@ -34,3 +34,9 @@ p5.js – For 3D rendering, animation, and UI
 p5.sound – For music playback, mic input, FFT
 
 
+
+
+🎶MUSIC CREDITS:
+"Monkeys Spinning Monkeys", "Bass Walker" and "Dark Fog" by Kevin MacLeod (incompetech.com)
+
+Licensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/

@@ -5,10 +5,8 @@
 
 
 let song;
-const songs = ['mp3/magnetic.mp3', 'mp3/seeLove.mp3', 'mp3/kawaiiRemix.mp3', 'mp3/suMuZheRemix.mp3', 'mp3/bukanPho.mp3', 'mp3/drum.mp3'];
-let songNames = ["1.Magnetic-ILLIT", "2.See Tinh-Hoang Thuy Linh",
-    "3.Kawaikute Gomen Remix-HoneyWorks", "4.SuMuZhe Remix-Zhang Xiaotan", "5.De Yang Gatal Gatal Sa-Bukan Pho DJ DESA Remix", "6.Drum"
-];
+const songs = ['mp3/monkeysSpinningMonkeys.mp3', 'mp3/bassWalker.mp3', 'mp3/darkFog.mp3'];
+let songNames = ["1.Monkeys Spinning Monkeys-Kevin MacLeod", "2.Bass Walker-Kevin MacLeod", "3.Dark Fog-Kevin MacLeod"];
 let currentSongIndex = 0;
 let changeSongButton;
 

@@ -93,3 +93,19 @@ select.changeSong{
 
 
 
+
+.credits{
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 12px;
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 11px;
+  color: #5f5980;
+  pointer-events: none;
+}
+.credits a{
+  color: #684ff4;
+  pointer-events: auto;
+}
